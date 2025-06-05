@@ -159,7 +159,7 @@ public class CheckboxListAdapter extends RecyclerView.Adapter<CheckboxListAdapte
                         break;
                     default:
                         holder.checkBoxView.setTextColor(ContextCompat.getColor(mContext,
-                                R.color.black));
+                                R.color.white));
                         holder.checkBoxView.setTypeface(null, Typeface.NORMAL);
                 }
 
